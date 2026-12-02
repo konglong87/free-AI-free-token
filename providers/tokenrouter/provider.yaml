@@ -1,0 +1,42 @@
+slug: tokenrouter
+name: TokenRouter
+verified_at: "2026-12-02"
+base_url: https://api.tokenrouter.com/v1
+openai_compatible: supported
+anthropic_endpoint: null
+free:
+  type: promo
+  note: 带 -free 后缀的模型输入输出 $0（节日优惠，未公布结束日期，随时可能停）；免费算力有限，稳定性与并发不保证
+requirements:
+  credit_card: none
+  real_name: unknown
+  region: unknown
+  other: 注册账号并创建 API key，无需信用卡；免费模型只需把模型 ID 换成带 -free 的版本
+sources:
+  - {label: 官网, url: "https://www.tokenrouter.com/"}
+  - {label: 模型列表, url: "https://www.tokenrouter.com/models"}
+  - {label: 使用指南, url: "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/"}
+usage_notes:
+  - 聚合转发平台，非模型原厂；免费算力有限，稳定性与并发不保证
+  - 代码和提示词会经过平台服务器，勿传入敏感内容
+home:
+  order: 180
+  pages: [readme, readme-b]
+  tags: [文本生成]
+  pending_tags: []
+  status: ok
+  status_note: null
+  signup: {label: 注册, url: "https://www.tokenrouter.com/"}
+  extras:
+    - {label: 模型列表, url: "https://www.tokenrouter.com/models", pages: [readme, readme-b]}
+models:
+  - id: deepseek/deepseek-v4.1-flash-1017-free
+    capabilities: [文本生成]
+    note: DeepSeek V4.1 Flash 1017 免费版
+    recommended: true
+    smoke: true
+    home: {pages: [readme, readme-b], label: DeepSeek V4.1 Flash 1017}
+  - id: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+    capabilities: [文本生成]
+    note: Nemotron 3 Nano Omni 30B 推理版免费模型
+    home: {pages: [readme]}

@@ -4,7 +4,7 @@
 
 免费 LLM 供应商、模型与 API 接入资料库
 
-<!-- providers-count:start --><a href="https://github.com/konglong87/free-AI-free-token"><img src="https://img.shields.io/badge/providers-17-2563eb?style=flat-square" alt="供应商数量"></a><!-- providers-count:end -->
+<!-- providers-count:start --><a href="https://github.com/konglong87/free-AI-free-token"><img src="https://img.shields.io/badge/providers-18-2563eb?style=flat-square" alt="供应商数量"></a><!-- providers-count:end -->
 <a href="https://github.com/konglong87/free-AI-free-token/tree/main/providers"><img src="https://img.shields.io/badge/models-curated-059669?style=flat-square" alt="模型清单"></a>
 <a href="https://github.com/konglong87/free-AI-free-token"><img src="https://img.shields.io/badge/docs-Markdown-f59e0b?style=flat-square" alt="文档格式"></a>
 
@@ -14,10 +14,10 @@
 
 <table width="100%">
 <tr>
-<td width="25%"><strong><!-- providers-count:start -->17<!-- providers-count:end --></strong><br><sub>供应商目录</sub></td>
+<td width="25%"><strong><!-- providers-count:start -->18<!-- providers-count:end --></strong><br><sub>供应商目录</sub></td>
 <td width="25%"><strong>OpenAI-compatible</strong><br><sub>优先收录</sub></td>
 <td width="25%"><strong>5</strong><br><sub>固定接入文档</sub></td>
-<td width="25%"><strong><!-- updated:start -->2026-11-26<!-- updated:end --></strong><br><sub>最后整理</sub></td>
+<td width="25%"><strong><!-- updated:start -->2026-12-02<!-- updated:end --></strong><br><sub>最后整理</sub></td>
 </tr>
 </table>
 
@@ -111,6 +111,10 @@
 <tr>
 <td valign="top"><a href="providers/cohere/"><strong>Cohere</strong></a><br><sub>📝 文本生成<br>👁 图片理解</sub><br><br><sub>免费方式：长期免费</sub></td>
 <td valign="top"><strong>文本生成 · Trial key 每月 1,000 次，不得商用</strong><br><code>command-a-03-2025</code><br><br><strong>文本生成 · 图片理解</strong><br><code>command-a-vision-07-2025</code><br><br><a href="https://api.cohere.ai/compatibility/v1">API</a> · <a href="https://dashboard.cohere.com/api-keys">注册</a> · <a href="providers/cohere/models.md">完整模型</a><br><sub>状态：🟡 官方文档已核对，注册与调用待实测；Trial key 不得商用 · <a href="https://docs.cohere.com/docs/rate-limits">限流说明</a> · <a href="providers/cohere/official-links.md">官方来源</a></sub></td>
+</tr>
+<tr>
+<td valign="top"><a href="providers/tokenrouter/"><strong>TokenRouter</strong></a><br><sub>📝 文本生成</sub><br><br><sub>免费方式：限时活动<br>门槛：无需绑卡</sub></td>
+<td valign="top"><strong>文本生成</strong><br><strong>DeepSeek V4.1 Flash 1017</strong><br><code>deepseek/deepseek-v4.1-flash-1017-free</code><br><br><a href="https://api.tokenrouter.com/v1">API</a> · <a href="https://www.tokenrouter.com/">注册</a> · <a href="providers/tokenrouter/models.md">完整模型</a><br><sub>状态：✅ · <a href="https://www.tokenrouter.com/models">模型列表</a></sub></td>
 </tr>
 </tbody>
 </table>
