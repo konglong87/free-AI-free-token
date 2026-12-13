@@ -1,0 +1,46 @@
+slug: tencent-tokenhub
+name: 腾讯云 TokenHub（中国站）
+verified_at: '2026-12-13'
+base_url: https://tokenhub.tencentmaas.com/v1
+openai_compatible: supported
+anthropic_endpoint: https://tokenhub.tencentmaas.com
+free:
+  type: one_time
+  note: 新人语言模型体验包 100 万 Token，本期至 2026-12-31，领取后 1 年有效；主账号共享额度。
+requirements: {credit_card: unknown, real_name: required, region: unknown, other: 中国站新人体验包}
+usage_notes:
+  - 未开启后付费时，免费额度用尽即停。
+sources:
+  - {label: 新人免费体验包, url: 'https://cloud.tencent.com/document/product/1823/130053'}
+  - {label: 模型列表, url: 'https://cloud.tencent.com/document/product/1823/130051'}
+  - {label: 快速入门, url: 'https://cloud.tencent.com/document/product/1823/130058'}
+home:
+  order: 200
+  pages: [readme, readme-b]
+  tags: [文本生成, 图片理解]
+  status: pending
+  status_note: 2026-12-31 前领取，100 万 Token / 1 年；不开后付费，用完即停。API 待实测
+  signup: {label: 领取入口, url: 'https://cloud.tencent.com/document/product/1823/130053'}
+models:
+  - id: hy4-flash
+    capabilities: [文本生成, 图片理解]
+    context: 1M
+    tool_calling: supported
+    home: {pages: [readme, readme-b]}
+  - id: hy4
+    capabilities: [文本生成, 图片理解]
+    context: 1M
+    tool_calling: supported
+    home: {pages: [readme, readme-b]}
+  - id: kimi-k3.1-pro
+    capabilities: [文本生成, 图片理解]
+    context: 1M
+    tool_calling: supported
+  - id: glm-5.4
+    capabilities: [文本生成]
+    context: 1M
+    tool_calling: supported
+  - id: minimax-m4
+    capabilities: [文本生成]
+    context: 1M
+    tool_calling: supported

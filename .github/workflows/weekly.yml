@@ -89,6 +89,8 @@ jobs:
           SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
           VOLCENGINE_ARK_API_KEY: ${{ secrets.VOLCENGINE_ARK_API_KEY }}
           ZHIPU_GLM_API_KEY: ${{ secrets.ZHIPU_GLM_API_KEY }}
+          ALIYUN_BAILIAN_API_KEY: ${{ secrets.ALIYUN_BAILIAN_API_KEY }}
+          TENCENT_TOKENHUB_API_KEY: ${{ secrets.TENCENT_TOKENHUB_API_KEY }}
         run: |
           args=()
           if [ -n "$PROVIDER" ]; then args+=(-provider "$PROVIDER"); fi

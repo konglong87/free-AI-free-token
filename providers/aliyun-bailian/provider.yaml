@@ -1,0 +1,29 @@
+slug: aliyun-bailian
+name: 阿里云百炼（北京）
+verified_at: '2026-12-13'
+base_url: https://trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+openai_compatible: supported
+anthropic_endpoint: https://trial.cn-beijing.maas.aliyuncs.com/apps/anthropic
+free:
+  type: one_time
+  note: 新人实时推理额度 100 万 Token，90 天有效，仅限北京。
+requirements: {credit_card: unknown, real_name: required, region: required, other: 华北2（北京）}
+usage_notes:
+  - 默认超额按量计费；调用前请为模型开启「免费额度用完即停」。
+sources:
+  - {label: 模型与价格, url: 'https://help.aliyun.com/zh/model-studio/qwen4-max'}
+  - {label: 新人额度, url: 'https://help.aliyun.com/zh/model-studio/new-free-quota'}
+  - {label: 接入地址, url: 'https://help.aliyun.com/zh/model-studio/base-url'}
+home:
+  order: 190
+  pages: [readme, readme-b]
+  tags: [文本生成, 图片理解]
+  status: pending
+  status_note: 新人 100 万 Token / 90 天；先开启用完即停。API 待实测
+  signup: {label: 控制台, url: 'https://bailian.console.aliyun.com/'}
+models:
+  - id: qwen4-max
+    capabilities: [文本生成, 图片理解]
+    context: 1M
+    tool_calling: supported
+    home: {pages: [readme, readme-b]}

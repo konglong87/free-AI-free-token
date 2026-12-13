@@ -3,10 +3,10 @@
 <p align="center">免费 LLM 供应商、模型与 API 接入资料库</p>
 
 <p align="center">
-  <!-- providers-count:start --><a href="https://github.com/konglong87/free-AI-free-token"><img src="https://img.shields.io/badge/providers-18-2563eb?style=flat-square" alt="供应商数量"></a><!-- providers-count:end -->
+  <!-- providers-count:start --><a href="https://github.com/konglong87/free-AI-free-token"><img src="https://img.shields.io/badge/providers-20-2563eb?style=flat-square" alt="供应商数量"></a><!-- providers-count:end -->
   <a href="https://github.com/konglong87/free-AI-free-token/tree/main/providers"><img src="https://img.shields.io/badge/models-curated-059669?style=flat-square" alt="模型清单"></a>
   <a href="https://github.com/konglong87/free-AI-free-token"><img src="https://img.shields.io/badge/docs-Markdown-f59e0b?style=flat-square" alt="文档格式"></a>
-  <!-- updated:start --><a href="https://github.com/konglong87/free-AI-free-token/commits/main"><img src="https://img.shields.io/badge/updated-2026--12--02-7c3aed?style=flat-square" alt="最后更新日期"></a><!-- updated:end -->
+  <!-- updated:start --><a href="https://github.com/konglong87/free-AI-free-token/commits/main"><img src="https://img.shields.io/badge/updated-2026--12--13-7c3aed?style=flat-square" alt="最后更新日期"></a><!-- updated:end -->
 </p>
 
 <p align="center">
@@ -120,6 +120,14 @@
 <tr>
 <td valign="top"><a href="providers/tokenrouter/"><strong>TokenRouter</strong></a><br><sub>📝 文本生成</sub><br><br><sub>免费方式：限时活动<br>门槛：无需绑卡</sub></td>
 <td valign="top"><strong>文本生成</strong><br><strong>DeepSeek V4.1 Flash 1017</strong><br><code>deepseek/deepseek-v4.1-flash-1017-free</code><br><code>nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free</code><br><br><a href="https://api.tokenrouter.com/v1">API</a> · <a href="https://www.tokenrouter.com/">注册</a> · <a href="providers/tokenrouter/models.md">完整模型</a><br><sub>状态：✅ · <a href="https://www.tokenrouter.com/models">模型列表</a></sub></td>
+</tr>
+<tr>
+<td valign="top"><a href="providers/aliyun-bailian/"><strong>阿里云百炼（北京）</strong></a><br><sub>📝 文本生成<br>👁 图片理解</sub><br><br><sub>免费方式：一次性赠金<br>门槛：需实名 · 有地区限制</sub></td>
+<td valign="top"><strong>文本生成 · 图片理解</strong><br><code>qwen4-max</code><br><br><a href="https://trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1">API</a> · <a href="https://bailian.console.aliyun.com/">控制台</a> · <a href="providers/aliyun-bailian/models.md">完整模型</a><br><sub>状态：🟡 新人 100 万 Token / 90 天；先开启用完即停。API 待实测</sub></td>
+</tr>
+<tr>
+<td valign="top"><a href="providers/tencent-tokenhub/"><strong>腾讯云 TokenHub（中国站）</strong></a><br><sub>📝 文本生成<br>👁 图片理解</sub><br><br><sub>免费方式：一次性赠金<br>门槛：需实名</sub></td>
+<td valign="top"><strong>文本生成 · 图片理解</strong><br><code>hy4-flash</code><br><code>hy4</code><br><br><a href="https://tokenhub.tencentmaas.com/v1">API</a> · <a href="https://cloud.tencent.com/document/product/1823/130053">领取入口</a> · <a href="providers/tencent-tokenhub/models.md">完整模型</a><br><sub>状态：🟡 2026-12-31 前领取，100 万 Token / 1 年；不开后付费，用完即停。API 待实测</sub></td>
 </tr>
 </tbody>
 </table>

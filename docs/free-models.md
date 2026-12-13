@@ -23,7 +23,6 @@
 | [Z.AI](https://docs.z.ai/guides/overview/pricing) | GLM-4.7-Flash · GLM-4.5-Flash · GLM-4.6V-Flash | `glm-4.7-flash`<br>`glm-4.5-flash`<br>`glm-4.6v-flash` | 输入/输出/缓存输入 $0；速率限制未公布 | 注册取 key 即可，无需信用卡；GLM-5.3-Flash 为付费模型 |
 | [APIsFreeLLM](https://apisfreellm.com) | free-ai（约 35B 微调模型） | `free-ai` | 每天 10,000 请求或 10,000,000 tokens（按公网 IP），1 请求/秒、2 并发；32K 上下文 | 无需注册、无需 key（key 栏填任意字符串）；⚠ 会记录请求技术信息，勿发敏感内容 |
 | [AnyAPI](https://anyapi.ai/) | Qwen3.8-27B Free · Ling 3.0 Flash Fin / Sante Free | `qwen/qwen3.8-27b:free`<br>`inclusionai/ling-3.0-flash-fin:free`<br>`inclusionai/ling-3.0-flash-sante:free` | 每天 100,000 AnyTokens（平台内部计费单位），UTC 午夜重置 | 免费账号 + API key，无需信用卡；每人限一个账号 |
-| [七牛云 Conatus Free](https://www.qiniu.com) | Conatus Free（融合模型） | `qiniu/conatus-free` | 实名账号每天 1 亿 token（单笔充值满 100 元可提至 10 亿）；1M 上下文、128K 最大输出，支持工具调用 | 七牛云账号 + 实名认证；活动至 2026-12-31，仅限中国区；Base URL `https://api.qnaigc.com/v1` |
 
 ## 二、限额较紧：适合轻量试用
 
@@ -69,3 +68,11 @@
 - **国内网络**：七牛云 Conatus Free、AMD Radeon Cloud Token Factory（中国站）、Z.AI。
 - **接入 OpenCode**：OpenCode Console 内置免费模型；其他渠道按各自 Base URL 配置为自定义 provider。
 - **敏感代码/数据**：不要发给转售、众包或会用于训练的渠道，优先选零数据留存或官方直营。
+
+## 国内直连补充（2026-12-13 核对）
+
+| 平台 | 模型 ID | 免费额度 | 使用条件 |
+| --- | --- | --- | --- |
+| [阿里云百炼](../providers/aliyun-bailian/) | `qwen4-max` | 新人 100 万 Token，90 天 | 实名，仅北京实时推理；先开启「免费额度用完即停」，否则超额计费 |
+| [腾讯云 TokenHub（中国站）](../providers/tencent-tokenhub/) | `hy4-flash`、`hy4`、`glm-5.4`、`kimi-k3.1-pro`、`minimax-m4` | 新人 100 万 Token，领取后 1 年 | 实名，本期领取截至 2026-12-31；主账号共享，不开后付费则用完即停 |
+| [七牛云 Conatus Free](https://www.qiniu.com/ai/free-models/conatus-2026) | `qiniu/conatus-free` | 每天 1 亿 Token，至 2026-12-31 | 实名即用；单笔充值大于 100 元可升至每天 10 亿，额度耗尽不扣费 |
