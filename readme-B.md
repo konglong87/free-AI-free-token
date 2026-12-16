@@ -28,7 +28,39 @@
 | 找免费模型 | [供应商目录](#供应商目录) |
 | 查 Base URL 和鉴权 | 对应目录的 `api.md` |
 | 配置 Claude Code / OpenClaw / OpenCode | 对应目录的 `integrations/` |
+| 让 Agent 帮我注册和接入 | [Agent 接入](#agent-接入--agent-quickstart) |
 | 新增一家供应商 | [贡献指南](docs/contribution-guide.md) |
+
+## Agent 接入 · Agent Quickstart
+
+让 Agent 帮你挑供应商、带你注册、验证 key：把下面的提示词发给你的 Agent（Claude Code、Codex、OpenClaw 等均可）。
+
+```text
+请从 free-AI-free-token 仓库（https://github.com/konglong87/free-AI-free-token）里帮我挑一个免费 LLM 供应商，并带我完成注册和接入：
+
+1. 读取 providers/*/provider.yaml（或在 tools/catalog 下运行 `go run . export`）。先问我的需求（是否要图片理解/工具调用、国内能否直连、能否接受绑卡/实名），再推荐 1~3 家，并说明免费条件和门槛。
+2. 我选定后，用浏览器打开该家的注册链接（signup），带我走流程。账号密码、验证码、实名、绑卡、同意条款都由我本人操作，你不要代填。
+3. 我拿到 API key 后，提醒我自己写进环境变量；不要让我把 key 发到聊天里，也不要写进代码或提交到仓库。
+4. 按该家 api.md 里的 Base URL 和模型 ID，发一个最小的 /chat/completions 请求验证可用。
+5. 我需要时，再按该目录 integrations/ 里的说明配置 Claude Code、Codex、OpenCode 等客户端。
+```
+
+<details>
+<summary>English prompt</summary>
+
+```text
+Help me pick a free LLM provider from the free-AI-free-token repo (https://github.com/konglong87/free-AI-free-token), then walk me through signup and setup:
+
+1. Read providers/*/provider.yaml (or run `go run . export` in tools/catalog). First ask what I need (image understanding / tool calling, reachable from my region, OK with a credit card / real-name verification), then recommend 1-3 providers with their free terms and requirements.
+2. Once I choose, open that provider's signup link in the browser and guide me through it. I handle passwords, CAPTCHAs, identity verification, payment cards and terms of service myself; do not fill those in for me.
+3. After I get an API key, remind me to put it in an environment variable myself. Never ask me to paste the key into chat, and never write it into code or commit it.
+4. Using the Base URL and model ID from that provider's api.md, send a minimal /chat/completions request to confirm it works.
+5. If I ask, configure Claude Code, Codex, OpenCode, etc. using that provider's integrations/ docs.
+```
+
+</details>
+
+> Agent 只负责选型、导航和验证；注册与密钥始终由用户本人操作。每家的免费条件以 `provider.yaml` 与官方页面为准。
 
 ## 供应商目录
 
