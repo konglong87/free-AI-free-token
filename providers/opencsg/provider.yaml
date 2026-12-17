@@ -1,0 +1,38 @@
+id: opencsg
+name: OpenCSG 传神
+summary: 注册+实名认证领30元TOKEN券＋1个月CSGLite订阅（原价39元），报名黑客松再领20元TOKEN券；一次性赠金/限时活动，非永久免费。
+website: https://opencsg.com
+console: https://opencsg.com
+api_docs: https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart
+pricing: https://opencsg.com
+region:
+  - CN
+modalities:
+  - text
+free:
+  type: one_time
+  quota: 注册+实名认证30元TOKEN券＋1个月CSGLite订阅；报名「开放引力OPC黑客松大赛」（2026/12/3–2027/1/8）再领20元TOKEN券（约3天审核到账）；邀请好友20元/人
+  reset: none
+  expires: TOKEN券有效期3个月
+  signup_required: true
+  card_required: false
+  notes: 一次性注册/活动赠额（signup/trial credits），不要写成永久免费；注册福利长期有效，黑客松为限时活动；不用绑卡。
+api:
+  base_url: https://opencsg.com/aigateway/v1
+  openai_compatible: true
+  anthropic_compatible: unknown
+  auth: api_key
+  env:
+    - OPENCSG_API_KEY
+models:
+  text:
+    - deepseek-v4.1-flash-1017
+integrations:
+  - cherry-studio
+  - cline
+  - codex
+  - opencode
+  - claude-code
+  - cc-switch
+verified_at: 2026-12-11
+status: active
