@@ -75,6 +75,8 @@ jobs:
           PROVIDER: ${{ inputs.provider }}
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
           AI21_LABS_API_KEY: ${{ secrets.AI21_LABS_API_KEY }}
+          AION_LABS_API_KEY: ${{ secrets.AION_LABS_API_KEY }}
+          AMD_RADEON_CLOUD_API_KEY: ${{ secrets.AMD_RADEON_CLOUD_API_KEY }}
           B_AI_API_KEY: ${{ secrets.B_AI_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
@@ -85,6 +87,8 @@ jobs:
           MODELSCOPE_API_KEY: ${{ secrets.MODELSCOPE_API_KEY }}
           NVIDIA_NIM_API_KEY: ${{ secrets.NVIDIA_NIM_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SAMBANOVA_API_KEY: ${{ secrets.SAMBANOVA_API_KEY }}
+          SCALEWAY_API_KEY: ${{ secrets.SCALEWAY_API_KEY }}
           SENSENOVA_API_KEY: ${{ secrets.SENSENOVA_API_KEY }}
           SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
           VOLCENGINE_ARK_API_KEY: ${{ secrets.VOLCENGINE_ARK_API_KEY }}

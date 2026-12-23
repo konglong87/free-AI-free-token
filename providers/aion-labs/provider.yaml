@@ -1,0 +1,64 @@
+slug: aion-labs
+name: AionLabs
+verified_at: "2026-12-23"
+base_url: https://api.aionlabs.ai/v1
+openai_compatible: supported
+anthropic_endpoint: null
+free:
+  type: daily
+  note: 注册后默认 Free Tier，但需通过 Stripe 验证支付卡（不扣费，一卡仅可激活一个免费账号）；验证前 API 返回 403 permission_error；额度 15 RPM / 20,000 TPM / 每日 20,000 tokens
+requirements:
+  credit_card: required
+  real_name: unknown
+  region: unknown
+  other: 需完成 Stripe 支付卡验证才能使用免费额度；一张卡只能激活一个免费账号
+usage_notes:
+  - 未完成支付卡验证前调用 API 会返回 403 permission_error。
+  - 一张支付卡只能激活一个免费账号；官方称验证不会扣费，但以 Stripe 页面为准。
+  - 免费限额为 15 RPM、20,000 TPM、每日 20,000 tokens。
+  - 支持流式输出与工具调用；GET /v1/models 无需认证。
+sources:
+  - {label: 速率限制与免费额度, url: "https://www.aionlabs.ai/docs/rate-limits/"}
+  - {label: 模型列表, url: "https://www.aionlabs.ai/docs/models/"}
+  - {label: API 参考, url: "https://www.aionlabs.ai/docs/api-reference/"}
+  - {label: 注册, url: "https://www.aionlabs.ai/accounts/signup/?next=%2Fapp%2Fapi-keys%2F"}
+home:
+  order: 260
+  pages: [readme, readme-b]
+  tags: [文本生成]
+  pending_tags: []
+  status: pending
+  status_note: 官方文档已核对；支付卡验证与 API 待实测
+  signup: {label: 注册, url: "https://www.aionlabs.ai/accounts/signup/?next=%2Fapp%2Fapi-keys%2F"}
+  extras:
+    - {label: 速率限制, url: "https://www.aionlabs.ai/docs/rate-limits/"}
+    - {label: 官方来源, url: providers/aion-labs/official-links.md}
+models:
+  - id: aion-labs/aion-3.5
+    capabilities: [文本生成]
+    context: 256K
+    note: 支持推理与工具调用，最大输出 32K
+    recommended: true
+    smoke: true
+    tool_calling: supported
+    home: {pages: [readme, readme-b], group_note: "需先完成支付卡验证"}
+  - id: aion-labs/aion-3.5-mini
+    capabilities: [文本生成]
+    context: 256K
+    home: {pages: [readme, readme-b], group_note: "需先完成支付卡验证"}
+  - id: aion-labs/aion-3.0
+    capabilities: [文本生成]
+    context: 128K
+    home: {pages: [readme, readme-b], group_note: "需先完成支付卡验证"}
+  - id: aion-labs/aion-3.0-mini
+    capabilities: [文本生成]
+    context: 128K
+    home: {pages: [readme, readme-b], group_note: "需先完成支付卡验证"}
+  - id: aion-labs/aion-2.0
+    capabilities: [文本生成]
+    context: 128K
+    home: {pages: [readme, readme-b], group_note: "需先完成支付卡验证"}
+  - id: aion-labs/aion-rp-llama-3.1-8b
+    capabilities: [文本生成]
+    context: 32K
+    home: {pages: [readme, readme-b], group_note: "需先完成支付卡验证"}

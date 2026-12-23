@@ -1,0 +1,91 @@
+slug: amd-radeon-cloud
+name: AMD Radeon Cloud Token Factory（中国站）
+verified_at: "2026-12-23"
+base_url: https://developer.amd.com.cn/radeon/api/v1
+openai_compatible: supported
+anthropic_endpoint: https://developer.amd.com.cn/radeon/api
+free:
+  type: daily
+  note: 免费开放，每日额度以点数（pts）计，每日 00:00（北京时间）重置；官方文档示例每日上限 10 点、20 RPM
+requirements:
+  credit_card: unknown
+  real_name: unknown
+  region: required
+  other: 仅中国站 developer.amd.com.cn；需注册并开通 Token Factory，账号审核通过后才生成 API Key（rc-...）
+usage_notes:
+  - 定位为免费试用/开发服务，官方条款说明不用于生产环境，禁止转售接口访问权限。
+  - 平台准入限速：每个 API Key 30 RPM，每 IP 120 RPM，每 Key 8 并发；网关计量：每账号 20 RPM，并受每日点数上限约束。
+  - 超限返回 429 并带 Retry-After，请按响应等待后重试。
+  - 非对话模型有专用端点：MinerU2.5-Pro 走 /v1/ocr，OmniVoice 走 /v1/audio/speech，Clef/d3/d3-flash 走 /v1/systemone。
+sources:
+  - {label: Token Factory 指南, url: "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/"}
+  - {label: API 概览, url: "https://amd-aim.github.io/radeon-cloud-docs/api/overview/"}
+  - {label: 模型总览, url: "https://amd-aim.github.io/radeon-cloud-docs/models/overview/"}
+  - {label: 速率限制, url: "https://amd-aim.github.io/radeon-cloud-docs/api/rate-limits/"}
+  - {label: 用量查询, url: "https://amd-aim.github.io/radeon-cloud-docs/api/usage/"}
+  - {label: Anthropic Messages, url: "https://amd-aim.github.io/radeon-cloud-docs/api/messages/"}
+  - {label: 认证方式, url: "https://amd-aim.github.io/radeon-cloud-docs/api/authentication/"}
+home:
+  order: 220
+  pages: [readme, readme-b]
+  tags: [文本生成, 图片理解]
+  pending_tags: []
+  status: pending
+  status_note: 官方文档已核对；API 与 Key 待实测
+  signup: {label: 开通 Token Factory, url: "https://developer.amd.com.cn/radeon/tokenfactory"}
+  extras:
+    - {label: Token Factory 指南, url: "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/"}
+    - {label: 官方来源, url: providers/amd-radeon-cloud/official-links.md}
+models:
+  - id: DeepSeek-V4.1-Flash
+    capabilities: [文本生成, 图片理解]
+    context: 1,048,576
+    note: 支持工具调用
+    recommended: true
+    smoke: true
+    tool_calling: supported
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: DeepSeek-V4-Flash
+    capabilities: [文本生成]
+    context: 1,048,576
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: Qwen3.8-27B
+    capabilities: [文本生成, 图片理解]
+    context: 262,144
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: Qwen4-35B-A3B
+    capabilities: [文本生成, 图片理解]
+    context: 1,048,576
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: Qwen3.8-Flash-Next
+    capabilities: [文本生成]
+    context: 262,144
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: GLM-5.3-Flash
+    capabilities: [文本生成]
+    context: 262,144
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: MiMo-V2.6-Flash
+    capabilities: [文本生成, 图片理解]
+    context: 1,048,576
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: MiniCPM5-2B
+    capabilities: [文本生成]
+    context: 131,072
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: MiniCPM-V-4.7-1B
+    capabilities: [文本生成, 图片理解]
+    context: 262,144
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: MiniCPM-V-4.7-35B-A3B
+    capabilities: [文本生成, 图片理解]
+    context: 262,144
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: Gemma-4-31B-IT
+    capabilities: [文本生成, 图片理解]
+    context: 262,144
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: Hy4-flash
+    capabilities: [文本生成, 图片理解]
+    context: 1,048,320
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}

@@ -1,0 +1,87 @@
+slug: scaleway
+name: Scaleway Generative APIs
+verified_at: "2026-12-23"
+base_url: https://api.scaleway.ai/v1
+openai_compatible: supported
+anthropic_endpoint: null
+free:
+  type: one_time
+  note: 新客户 Serverless 免费额度 1,000,000 tokens（另含 60 分钟音频转写）；按最贵 token 优先抵扣，最低计费单位 1,000 tokens，用完后按量计费
+requirements:
+  credit_card: unknown
+  real_name: unknown
+  region: unknown
+  other: 注册 Scaleway 控制台并开通 Generative APIs；免费额度仅新客户，可在控制台查看剩余
+usage_notes:
+  - 免费额度只适用于 Serverless；Dedicated 独立部署不在免费范围内。
+  - 官方 OpenAI 兼容层支持 Chat Completions 与 Responses，旧版 /v1/completions 不支持。
+  - 免费额度按最贵 token 优先抵扣，最低计费单位为 1,000 tokens。
+  - 官方 Claude Code 集成需通过 y-router 代理，本次未验证。
+sources:
+  - {label: 常见问题（免费额度）, url: "https://www.scaleway.com/en/docs/generative-apis/faq/"}
+  - {label: 价格, url: "https://www.scaleway.com/en/pricing/model-as-a-service/"}
+  - {label: 支持模型, url: "https://www.scaleway.com/en/docs/generative-apis/model-capabilities/supported-models/"}
+  - {label: OpenAI 兼容, url: "https://www.scaleway.com/en/docs/generative-apis/api-cli/openai-compatibility/"}
+  - {label: Claude Code 集成, url: "https://www.scaleway.com/en/docs/generative-apis/integrations/integrate-with-claude-code/"}
+home:
+  order: 250
+  pages: [readme, readme-b]
+  tags: [文本生成, 图片理解]
+  pending_tags: []
+  status: pending
+  status_note: 官方文档已核对；API 与免费额度待实测
+  signup: {label: 注册, url: "https://console.scaleway.com/"}
+  extras:
+    - {label: 免费额度说明, url: "https://www.scaleway.com/en/docs/generative-apis/faq/"}
+    - {label: 官方来源, url: providers/scaleway/official-links.md}
+models:
+  - id: deepseek-v4.1-flash-1214
+    capabilities: [文本生成, 图片理解]
+    context: 256k
+    recommended: true
+    smoke: true
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: deepseek-v4.1-flash-1017
+    capabilities: [文本生成, 图片理解]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: deepseek-v4-flash-0731
+    capabilities: [文本生成]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: glm-5.3
+    capabilities: [文本生成]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: glm-5.2
+    capabilities: [文本生成]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: qwen3.8-27b
+    capabilities: [文本生成, 图片理解]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: qwen3.6-35b-a3b
+    capabilities: [文本生成, 图片理解]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: gemma-4-26b-a4b-it
+    capabilities: [文本生成, 图片理解]
+    context: 256k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: devstral-2-123b-instruct-2512
+    capabilities: [文本生成]
+    context: 200k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: gpt-oss-120b
+    capabilities: [文本生成]
+    context: 128k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: holo2-30b-a3b
+    capabilities: [文本生成, 图片理解]
+    context: 22k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}
+  - id: qwen3.5-397b-a17b
+    capabilities: [文本生成, 图片理解]
+    context: 250k
+    home: {pages: [readme, readme-b], group_note: "一次性 1,000,000 tokens"}

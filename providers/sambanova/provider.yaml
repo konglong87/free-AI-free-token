@@ -1,0 +1,52 @@
+slug: sambanova
+name: SambaNova
+verified_at: "2026-12-23"
+base_url: https://api.sambanova.ai/v1
+openai_compatible: supported
+anthropic_endpoint: https://api.sambanova.ai
+free:
+  type: daily
+  note: Free Tier（未绑定支付方式）仅 gpt-oss-120b 与 gemma-4-31B-it，20 RPM / 20 RPD / 200,000 TPD；绑定支付方式进入 Developer Tier（20M TPD，60 RPM / 12,000 RPD）
+requirements:
+  credit_card: none
+  real_name: unknown
+  region: unknown
+  other: Free Tier 对应不绑定支付方式；所有 SambaCloud 模型均标记 Preview，仅限评估与实验，可能随时移除
+usage_notes:
+  - 官方将 SambaCloud 模型标为 Preview，不保证生产可用，可能调整或下线。
+  - Free Tier 与 Developer Tier 模型范围、限速不同；绑定支付方式前请核对当前条款。
+  - 官方 Claude Code 指南中的 MiniMax-M3.1-Flash 示例属于 Developer Tier；Free Tier 请用 gpt-oss-120b 或 gemma-4-31B-it。
+  - 认证直接使用 API Key（环境变量 SAMBANOVA_API_KEY），OpenAI 路径 /v1/chat/completions，Anthropic 路径 /v1/messages。
+sources:
+  - {label: 速率限制, url: "https://docs.sambanova.ai/docs/en/models/rate-limits"}
+  - {label: 模型总览, url: "https://docs.sambanova.ai/docs/en/models/sambacloud-models"}
+  - {label: API Key 与 URL, url: "https://docs.sambanova.ai/docs/en/get-started/api-keys-urls"}
+  - {label: OpenAI 兼容, url: "https://docs.sambanova.ai/docs/en/features/openai-compatibility"}
+  - {label: Anthropic 兼容, url: "https://docs.sambanova.ai/docs/en/features/anthropic-compatibility"}
+  - {label: Claude Code 集成, url: "https://docs.sambanova.ai/docs/en/integrations/claude-code"}
+home:
+  order: 240
+  pages: [readme, readme-b]
+  tags: [文本生成, 图片理解]
+  pending_tags: []
+  status: pending
+  status_note: 官方文档已核对；API 待实测
+  signup: {label: 注册, url: "https://cloud.sambanova.ai/apis"}
+  extras:
+    - {label: 速率限制, url: "https://docs.sambanova.ai/docs/en/models/rate-limits"}
+    - {label: 官方来源, url: providers/sambanova/official-links.md}
+models:
+  - id: gpt-oss-120b
+    capabilities: [文本生成]
+    rpm: 20
+    rpd: 20
+    tpd: 200000
+    recommended: true
+    smoke: true
+    home: {pages: [readme, readme-b], group_note: "Free Tier 仅 2 个模型"}
+  - id: gemma-4-31B-it
+    capabilities: [文本生成, 图片理解]
+    rpm: 20
+    rpd: 20
+    tpd: 200000
+    home: {pages: [readme, readme-b], group_note: "Free Tier 仅 2 个模型"}

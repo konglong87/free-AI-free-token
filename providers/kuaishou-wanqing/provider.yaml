@@ -1,0 +1,98 @@
+slug: kuaishou-wanqing
+name: 快手万擎（Vanchin）
+verified_at: "2026-12-23"
+base_url: https://wanqing.streamlakeapi.com/api/gateway/v1/endpoints
+openai_compatible: supported
+anthropic_endpoint: null
+free:
+  type: promo
+  note: 新用户完成实名认证并首次开通万擎可领 ¥20 体验券（30 天有效，活动页 2026-09-07 至 12-31）；官方文档另说明免费推理额度按批次发放，以活动说明为准
+requirements:
+  credit_card: unknown
+  real_name: required
+  region: unknown
+  other: 需注册并认证 StreamLake 用户、开通万擎服务；新户券需已实名且首次开通；在线推理需创建接入点
+usage_notes:
+  - 免费额度仅抵扣在线推理（输入、输出、缓存命中 token），不抵扣批量推理。
+  - 免费额度用尽后按 tokens 后付费计费，余额不足会冻结服务；不使用时注意关闭后付费或关注额度。
+  - 请求的 model 字段填控制台生成的在线推理接入点 ID（ep-...），不是模型名称；需先新建推理服务并等待运行中。
+sources:
+  - {label: 免费推理额度, url: "https://www.streamlake.com/document/WANQING/mdsor5767ob7s796sp6"}
+  - {label: API 快速开始, url: "https://www.streamlake.com/document/WANQING/me6yi4shauyxx5fhdtv"}
+  - {label: 在线推理点对话 API, url: "https://www.streamlake.com/document/WANQING/me6z3u08sjus2mzplbj"}
+  - {label: 模型服务价格, url: "https://www.streamlake.com/document/WANQING/mdsorb4ejjptsmfyrn"}
+  - {label: 万擎四重礼遇, url: "https://www.streamlake.com/marketing/wanqing-privilege"}
+home:
+  order: 210
+  pages: [readme, readme-b]
+  tags: [文本生成]
+  pending_tags: []
+  status: pending
+  status_note: 官方文档已核对；需控制台接入点 ID，API 待实测
+  signup: {label: 注册, url: "https://console.streamlake.com/console/home/index"}
+  extras:
+    - {label: 免费额度说明, url: "https://www.streamlake.com/document/WANQING/mdsor5767ob7s796sp6"}
+    - {label: 官方来源, url: providers/kuaishou-wanqing/official-links.md}
+models:
+  - id: DeepSeek-V4.1-Flash
+    capabilities: [文本生成]
+    context: 1M
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    recommended: true
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: DeepSeek-V4.1-Flash-1017
+    capabilities: [文本生成]
+    context: 1M
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: DeepSeek-V4-Flash
+    capabilities: [文本生成]
+    context: 1M
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: DeepSeek-V4-Pro
+    capabilities: [文本生成]
+    context: 1M
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: Qwen3.5-397B-A17B
+    capabilities: [文本生成]
+    context: 256K
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: Kimi-K3.1-Pro
+    capabilities: [文本生成]
+    context: 1024K
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: GLM-5.3
+    capabilities: [文本生成]
+    context: 1M
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: GLM-5.3-Flash
+    capabilities: [文本生成]
+    context: 1M
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+    home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
+  - id: Qwen3.6-27B
+    capabilities: [文本生成]
+    context: 256K
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+  - id: Qwen3.6-35B-A3B
+    capabilities: [文本生成]
+    context: 256K
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+  - id: Kimi-K2.7-Code
+    capabilities: [文本生成]
+    context: 256K
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+  - id: MiniMax-M3.1-Flash
+    capabilities: [文本生成]
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+  - id: MiMo-V2.6-Pro
+    capabilities: [文本生成]
+    note: 请求时 model 填控制台接入点 ID（ep-...）
+  - id: HY4-Flash
+    capabilities: [文本生成]
+    note: 请求时 model 填控制台接入点 ID（ep-...）
