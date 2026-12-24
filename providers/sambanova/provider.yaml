@@ -1,6 +1,6 @@
 slug: sambanova
 name: SambaNova
-verified_at: "2026-12-23"
+verified_at: "2026-12-24"
 base_url: https://api.sambanova.ai/v1
 openai_compatible: supported
 anthropic_endpoint: https://api.sambanova.ai
@@ -15,7 +15,7 @@ requirements:
 usage_notes:
   - 官方将 SambaCloud 模型标为 Preview，不保证生产可用，可能调整或下线。
   - Free Tier 与 Developer Tier 模型范围、限速不同；绑定支付方式前请核对当前条款。
-  - 官方 Claude Code 指南中的 MiniMax-M3.1-Flash 示例属于 Developer Tier；Free Tier 请用 gpt-oss-120b 或 gemma-4-31B-it。
+  - 官方 Claude Code 指南示例用的 MiniMax-M3.1-Flash 未列在限速页的任何层级；Free Tier 请用 gpt-oss-120b 或 gemma-4-31B-it。
   - 认证直接使用 API Key（环境变量 SAMBANOVA_API_KEY），OpenAI 路径 /v1/chat/completions，Anthropic 路径 /v1/messages。
 sources:
   - {label: 速率限制, url: "https://docs.sambanova.ai/docs/en/models/rate-limits"}

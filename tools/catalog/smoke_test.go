@@ -299,3 +299,28 @@ func TestSmokePlaceholderBaseURLSkipped(t *testing.T) {
 		t.Fatalf("输出缺少占位符提示:\n%s", out.String())
 	}
 }
+
+func TestSmokeManualProviderSkipped(t *testing.T) {
+	hit := false
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) { hit = true }))
+	defer srv.Close()
+	root := smokeRoot(t, srv.URL)
+	path := filepath.Join(root, "providers", "demo", "provider.yaml")
+	data, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(path, append([]byte("manual_smoke: true\n"), data...), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	var out bytes.Buffer
+	if code := runSmoke(root, smokeOptions(map[string]string{"DEMO_API_KEY": fakeKey}), &out); code != 0 {
+		t.Fatalf("跳过应返回 0，得到 %d\n%s", code, out.String())
+	}
+	if hit {
+		t.Fatal("manual_smoke 的供应商不应发请求")
+	}
+	if !strings.Contains(out.String(), "需手动实测）1 家：demo") {
+		t.Fatalf("输出缺少手动实测提示:\n%s", out.String())
+	}
+}

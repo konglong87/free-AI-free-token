@@ -3,6 +3,7 @@ name: 快手万擎（Vanchin）
 verified_at: "2026-12-23"
 base_url: https://wanqing.streamlakeapi.com/api/gateway/v1/endpoints
 openai_compatible: supported
+manual_smoke: true
 anthropic_endpoint: null
 free:
   type: promo
@@ -38,7 +39,6 @@ models:
     capabilities: [文本生成]
     context: 1M
     note: 请求时 model 填控制台接入点 ID（ep-...）
-    recommended: true
     home: {pages: [readme, readme-b], group_note: "model 填控制台接入点 ID"}
   - id: DeepSeek-V4.1-Flash-1017
     capabilities: [文本生成]

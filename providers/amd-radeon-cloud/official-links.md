@@ -8,4 +8,4 @@
 - [Anthropic Messages](https://amd-aim.github.io/radeon-cloud-docs/api/messages/)
 - [认证方式](https://amd-aim.github.io/radeon-cloud-docs/api/authentication/)
 
-2026-12-23 核对官方文档；未验证账号审核、Key 创建或实际调用。
+2026-12-24 核对官方文档；未验证账号审核、Key 创建或实际调用。

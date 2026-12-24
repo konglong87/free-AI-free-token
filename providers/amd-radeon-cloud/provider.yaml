@@ -1,12 +1,12 @@
 slug: amd-radeon-cloud
 name: AMD Radeon Cloud Token Factory（中国站）
-verified_at: "2026-12-23"
+verified_at: "2026-12-24"
 base_url: https://developer.amd.com.cn/radeon/api/v1
 openai_compatible: supported
 anthropic_endpoint: https://developer.amd.com.cn/radeon/api
 free:
   type: daily
-  note: 免费开放，每日额度以点数（pts）计，每日 00:00（北京时间）重置；官方文档示例每日上限 10 点、20 RPM
+  note: 免费开放，每日额度以点数（pts）计，每日 00:00（北京时间）重置；官方用量接口示例为每日上限 10 点、30 RPM，网关另限每账号 20 RPM
 requirements:
   credit_card: unknown
   real_name: unknown
@@ -15,6 +15,7 @@ requirements:
 usage_notes:
   - 定位为免费试用/开发服务，官方条款说明不用于生产环境，禁止转售接口访问权限。
   - 平台准入限速：每个 API Key 30 RPM，每 IP 120 RPM，每 Key 8 并发；网关计量：每账号 20 RPM，并受每日点数上限约束。
+  - Claude Code 默认发送的 thinking.budget_tokens 会被当前提供的模型以 400 拒绝，需关闭 thinking 或改用 effort。
   - 超限返回 429 并带 Retry-After，请按响应等待后重试。
   - 非对话模型有专用端点：MinerU2.5-Pro 走 /v1/ocr，OmniVoice 走 /v1/audio/speech，Clef/d3/d3-flash 走 /v1/systemone。
 sources:

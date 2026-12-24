@@ -1,6 +1,6 @@
 slug: aion-labs
 name: AionLabs
-verified_at: "2026-12-23"
+verified_at: "2026-12-24"
 base_url: https://api.aionlabs.ai/v1
 openai_compatible: supported
 anthropic_endpoint: null
@@ -16,7 +16,7 @@ usage_notes:
   - 未完成支付卡验证前调用 API 会返回 403 permission_error。
   - 一张支付卡只能激活一个免费账号；官方称验证不会扣费，但以 Stripe 页面为准。
   - 免费限额为 15 RPM、20,000 TPM、每日 20,000 tokens。
-  - 支持流式输出与工具调用；GET /v1/models 无需认证。
+  - 支持流式输出；除 aion-rp-llama-3.1-8b 外的模型支持工具调用；GET /v1/models 无需认证。
 sources:
   - {label: 速率限制与免费额度, url: "https://www.aionlabs.ai/docs/rate-limits/"}
   - {label: 模型列表, url: "https://www.aionlabs.ai/docs/models/"}

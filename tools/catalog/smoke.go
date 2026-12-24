@@ -24,7 +24,7 @@ type SmokeResult struct {
 	Name        string
 	EnvVar      string
 	Skipped     bool
-	Placeholder bool // 跳过原因：base_url 含 {占位符}，需手动实测
+	Placeholder bool // 跳过原因：manual_smoke 或 base_url 含 {占位符}，需手动实测
 	Model       string
 	ModelsCode  int // 0 = 没有拿到 HTTP 响应（网络错误或超时）
 	ChatCode    int
@@ -212,7 +212,7 @@ func RenderSmoke(results []SmokeResult) string {
 		for i, r := range manual {
 			names[i] = r.Slug
 		}
-		fmt.Fprintf(&b, "\n跳过（base_url 含占位符，需手动实测）%d 家：%s\n", len(manual), strings.Join(names, "、"))
+		fmt.Fprintf(&b, "\n跳过（manual_smoke 或 base_url 含占位符，需手动实测）%d 家：%s\n", len(manual), strings.Join(names, "、"))
 	}
 	return b.String()
 }
@@ -263,7 +263,7 @@ func runSmoke(root string, o smokeOpts, out io.Writer) int {
 	client := &http.Client{Timeout: o.Timeout}
 	var results []SmokeResult
 	for _, p := range selected {
-		if strings.Contains(p.BaseURL, "{") {
+		if p.ManualSmoke || strings.Contains(p.BaseURL, "{") {
 			results = append(results, SmokeResult{Slug: p.Slug, Name: p.Name, EnvVar: SmokeEnvVar(p.Slug), Skipped: true, Placeholder: true})
 			continue
 		}

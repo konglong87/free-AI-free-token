@@ -15,4 +15,4 @@ curl -sS 'https://api.scaleway.ai/v1/chat/completions' \
   -d '{"model":"deepseek-v4.1-flash-1214","messages":[{"role":"user","content":"你好"}]}'
 ```
 
-新客户 Serverless 免费额度为 1,000,000 tokens（最低计费单位 1,000 tokens），用完后按量计费；详见[常见问题](https://www.scaleway.com/en/docs/generative-apis/faq/)。
+Serverless 免费额度为 1,000,000 tokens（最低计费单位 1,000 tokens），用完后按量计费；详见[常见问题](https://www.scaleway.com/en/docs/generative-apis/faq/)。

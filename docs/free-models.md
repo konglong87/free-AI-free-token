@@ -2,7 +2,7 @@
 
 按「免费程度」汇总当前可注册使用的免费大模型渠道。只记录模型、模型 ID、额度与使用门槛。
 
-- 整理日期：2026-12-23
+- 整理日期：2026-12-24
 - 免费政策变化很快，多数为限时活动；接入前请以平台页面为准。
 - 带 ⚠ 的渠道有地区、客户端或数据使用限制，先看清再注册。
 - 已收录为完整供应商目录的渠道，见 [providers/](../providers/)。
@@ -18,7 +18,7 @@
 | [Numes](https://numes.ai) | Kimi K3.1 Pro · DeepSeek V4.1 Flash · GLM 5.3 · Nemotron 3 Ultra | 以控制台为准 | 限时免费，未公布结束时间 | 注册并验证邮箱；⚠ 部分模型速度参差，提示词会到达服务方 |
 | [OpenCode Console](https://opencode.ai/zen) | DeepSeek V4.1 Flash Free · MiMo V2.6 Flash Free · Nemotron 3.5 Super VL / Lightning Free · Hy4 Flash Free 等 11 个 | `deepseek-v4.1-flash-free`<br>`mimo-v2.6-flash-free`<br>`nemotron-3.5-super-vl-free`<br>`nemotron-3.5-lightning-free`<br>`hy4-flash-free`<br>`jev-1.13-free`<br>`beam-free`<br>`flint-40b-free`<br>`iceman-free`<br>`big-pickle`<br>`seaglass-alpha-free` | 限时免费，免费池会轮换 | 在 OpenCode 内使用免费模型无需账单信息；⚠ 只能在 OpenCode 内使用，不能当通用 API |
 | [Packet.ai Token Factory](https://packet.ai/token-factory-free) | DeepSeek V4.1 Flash NVFP4 · MiniMax M3.1 Flash · Qwen2.5-1.5B Instruct | `DeepSeek-V4.1-Flash-NVFP4`<br>`MiniMax-M3.1-Flash`<br>`Qwen2.5-1.5B-Instruct` | 输入输出 $0，免费至 2026-12-16；131K 上下文 | 注册即可；需手机验证；Base URL `https://api.packet.ai/v1` |
-| [AMD Radeon Cloud Token Factory](../providers/amd-radeon-cloud/README.md) | DeepSeek V4.1 Flash · DeepSeek V4 Flash · Qwen3.8-27B · GLM 5.3 Flash · MiMo V2.6 Flash · Gemma 4 31B 等 | `DeepSeek-V4.1-Flash` 等 | 每日点数上限（文档示例 10 点、20 RPM），00:00（北京时间）重置；平台 30 RPM/Key、120 RPM/IP，网关 20 RPM/账号 | 仅中国站账号，开通 Token Factory 并等审核通过；⚠ 仅限开发测试，不用于生产 |
+| [AMD Radeon Cloud Token Factory](../providers/amd-radeon-cloud/README.md) | DeepSeek V4.1 Flash · DeepSeek V4 Flash · Qwen3.8-27B · GLM 5.3 Flash · MiMo V2.6 Flash · Gemma 4 31B 等 | `DeepSeek-V4.1-Flash` 等 | 每日点数上限（官方示例 10 点），00:00（北京时间）重置；平台 30 RPM/Key、120 RPM/IP，网关 20 RPM/账号 | 仅中国站账号，开通 Token Factory 并等审核通过；⚠ 仅限开发测试，不用于生产 |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/) | DeepSeek V4.1 Flash 1017 · DeepSeek V4 Flash · GLM 5.3 Flash · gpt-oss 120B · Llama 3.3 70B | `@cf/deepseek-ai/deepseek-v4.1-flash-1017`<br>`@cf/deepseek-ai/deepseek-v4-flash-0731`<br>`@cf/zai-org/glm-5.3-flash` | 每天 10,000 Neurons，00:00 UTC 重置；超量需 Workers Paid | Cloudflare 账号即可，无需信用卡；部分模型需付费计划 |
 | [Z.AI](https://docs.z.ai/guides/overview/pricing) | GLM-4.7-Flash · GLM-4.5-Flash · GLM-4.6V-Flash | `glm-4.7-flash`<br>`glm-4.5-flash`<br>`glm-4.6v-flash` | 输入/输出/缓存输入 $0；速率限制未公布 | 注册取 key 即可，无需信用卡；GLM-5.3-Flash 为付费模型 |
 | [APIsFreeLLM](https://apisfreellm.com) | free-ai（约 35B 微调模型） | `free-ai` | 每天 10,000 请求或 10,000,000 tokens（按公网 IP），1 请求/秒、2 并发；32K 上下文 | 无需注册、无需 key（key 栏填任意字符串）；⚠ 会记录请求技术信息，勿发敏感内容 |
@@ -31,7 +31,7 @@
 | [UnoRouter](https://unorouter.com) | DeepSeek V4.1 Flash 1017 · V4 Pro · Chat | `deepseek-v4.1-flash-1017:free` | 约 1 请求/分钟，延迟较高 | 注册即可；⚠ 部分上游会保留提示词或用于训练 |
 | [BeatAPI](https://beatapi.io/deepseek-v4-1-flash-api) | DeepSeek V4.1 Flash（另有 GLM 5.3 Flash、Hunyuan HY4 Flash 限时免费） | `deepseek-v4.1-flash-free` | 充值前每账号 1 次/分钟，充值后 10 次/分钟；可随时限流或下线 | 注册取 key，无需充值；Base URL `https://api.beatapi.io/v1` |
 | [BazaarLink](https://bazaarlink.ai/free) | DeepSeek V4 Flash 0731 Free · Qwen 3.7 Flash · Nemotron 3.5 Lightning Free 等 6–7 个轮换模型 | `deepseek-v4-flash-0731free`<br>`nemotron-3.5-lightning-free` | 10 RPM、每天 60 加权单位（UTC 0 点重置），2 并发 | 注册即可，无需信用卡；免费模型轮换 |
-| [IBM watsonx.ai](../providers/ibm-watsonx/README.md) | Granite 4 H Small · Llama 3.3 70B · gpt-oss 120B · Mistral Small 3.1 · Llama 4 Maverick | `ibm/granite-4-h-small` 等 | Lite 计划每月 300,000 tokens（1,000 tokens = 1 RU）、20 CUH、2 请求/秒 | 注册 IBM Cloud 并创建 Lite 服务与项目；需 IAM Token + `project_id`/`space_id`，非原样 OpenAI 兼容 |
+| [IBM watsonx.ai](../providers/ibm-watsonx/README.md) | Granite 4 H Small · Llama 3.3 70B · gpt-oss 120B · Mistral Small 3.1 · Llama 4 Maverick | `ibm/granite-4-h-small` 等 | Lite 计划每月 300,000 tokens（1,000 tokens = 1 RU）、20 CUH、2 请求/秒 | 注册 IBM Cloud（需信用卡验证身份）并创建 Lite 服务与项目；需 IAM Token + `project_id`/`space_id`，OpenAI 兼容性未实测 |
 | [SambaNova](../providers/sambanova/README.md) | gpt-oss-120b · Gemma 4 31B IT | `gpt-oss-120b`<br>`gemma-4-31B-it` | Free Tier 20 RPM / 20 RPD / 200,000 TPD | 注册即用，无需绑卡；绑定支付方式进入 Developer Tier；⚠ 模型均为 Preview，仅限评估 |
 
 ## 三、一次性额度：用完即止
@@ -49,7 +49,7 @@
 | [Public AI](https://platform.publicai.co/plans) | 开源/主权模型（如 Apertus） | 以控制台目录为准 | 新账号 $2；每 key 100 请求/分钟 | 注册建 key，无需信用卡；Base URL `https://api.publicai.co/v1` |
 | [Dahl Inference](https://inference.dahl.global/) | MiniMax M2.7 · DeepSeek V4 Flash · GLM-5.3 Flash · Qwen 3.8 Flash | 以 `GET /v1/models` 为准 | 新账号一次性 100M tokens；7 天无请求则失效；需先把额度从 pool 分配到 key | 仅需用户名，无需邮箱与绑卡；登录码丢失无法找回 |
 | [Sarvam AI Token Factory](https://www.sarvam.ai/try/deepseek-v4-1-flash-api) | DeepSeek V4.1 Flash 1017 · GLM-5.3 · Sarvam 105B · Gemma 4 31B | `deepseekv4.1-flash-1017` | 注册赠免费 credits，金额与有效期未公布；1M 上下文 | 注册并验证身份；Base URL `https://api.sarvam.ai/v2`；⚠ 默认可能用内容改进模型 |
-| [Scaleway Generative APIs](../providers/scaleway/README.md) | DeepSeek V4.1 Flash · GLM 5.3 · Qwen 3.8 27B · gpt-oss 120B 等 | `deepseek-v4.1-flash-1214` 等 | Serverless 新客户 1,000,000 tokens（另含 60 分钟音频转写），最低计费 1,000 tokens，用完按量计费 | 注册 Scaleway 控制台并开通 Generative APIs |
+| [Scaleway Generative APIs](../providers/scaleway/README.md) | DeepSeek V4.1 Flash · GLM 5.3 · Qwen 3.8 27B · gpt-oss 120B 等 | `deepseek-v4.1-flash-1214` 等 | Serverless 1,000,000 tokens（另含 60 分钟音频转写；官方 FAQ 未说明是否一次性），最低计费 1,000 tokens，用完按量计费 | 注册 Scaleway 控制台并开通 Generative APIs |
 
 ## 四、有条件免费
 

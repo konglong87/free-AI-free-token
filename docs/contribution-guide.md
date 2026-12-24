@@ -105,7 +105,7 @@ key 不要写进仓库或脚本；输出里出现的 key 会被替换成 `***`�
 | volcengine-ark | `VOLCENGINE_ARK_API_KEY` |
 | zhipu-glm | `ZHIPU_GLM_API_KEY` |
 
-没配置的 Secret 对应的供应商会被自动跳过。`base_url` 含 `{占位符}` 的供应商（如 `cloudflare-workers-ai` 的 `{account_id}`、`ibm-watsonx` 的 `{region}`）无论有没有 key 都会被跳过，输出里标注「需手动实测」，不需要配 Secret。快手万擎的 `model` 是控制台接入点 ID（`ep-...`），也未纳入自动实测。新增供应商后，除了建 Secret，还要把 `<SLUG>_API_KEY: ${{ secrets.<SLUG>_API_KEY }}` 加到 `weekly.yml` 的 `smoke` 步骤的 `env` 里，Actions 才会把它传给 `smoke`。
+没配置的 Secret 对应的供应商会被自动跳过。`base_url` 含 `{占位符}` 的供应商（如 `cloudflare-workers-ai` 的 `{account_id}`、`ibm-watsonx` 的 `{region}`）无论有没有 key 都会被跳过，输出里标注「需手动实测」，不需要配 Secret。设了 `manual_smoke: true` 的供应商同样跳过（如 `kuaishou-wanqing`，`model` 须填控制台接入点 ID `ep-...`）。新增供应商后，除了建 Secret，还要把 `<SLUG>_API_KEY: ${{ secrets.<SLUG>_API_KEY }}` 加到 `weekly.yml` 的 `smoke` 步骤的 `env` 里，Actions 才会把它传给 `smoke`。
 
 ## 必填检查
 

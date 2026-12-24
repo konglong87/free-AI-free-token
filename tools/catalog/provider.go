@@ -94,7 +94,8 @@ type Provider struct {
 	Free              Free         `yaml:"free"`
 	Requirements      Requirements `yaml:"requirements"`
 	Sources           []Link       `yaml:"sources"`
-	UsageNotes        []string     `yaml:"usage_notes"` // 用户必须知道的使用限制：输入用于训练、禁止商用、需实名等
+	UsageNotes        []string     `yaml:"usage_notes"`  // 用户必须知道的使用限制：输入用于训练、禁止商用、需实名等
+	ManualSmoke       bool         `yaml:"manual_smoke"` // 无法自动实测（如 model 须填控制台生成的 ID），smoke 跳过
 	Home              Home         `yaml:"home"`
 	Models            []Model      `yaml:"models"`
 }

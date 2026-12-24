@@ -7,4 +7,4 @@
 - [Claude Code 集成](https://www.scaleway.com/en/docs/generative-apis/integrations/integrate-with-claude-code/)
 - [注册 Scaleway 控制台](https://console.scaleway.com/)
 
-2026-12-23 核对官方文档；未创建账号或实测 API。
+2026-12-24 核对官方文档；未创建账号或实测 API。

@@ -1,6 +1,6 @@
 slug: ibm-watsonx
 name: IBM watsonx.ai
-verified_at: "2026-12-23"
+verified_at: "2026-12-24"
 base_url: https://{region}.ml.cloud.ibm.com/ml/v1
 openai_compatible: unverified
 anthropic_endpoint: null
@@ -8,15 +8,15 @@ free:
   type: permanent
   note: Lite 计划每月 300,000 tokens 基础模型推理（1,000 tokens = 1 RU）、20 CUH、2 inference requests/s
 requirements:
-  credit_card: unknown
+  credit_card: required
   real_name: unknown
   region: none
-  other: 注册 IBM Cloud 并创建 watsonx.ai Lite 服务与项目；用 IBM Cloud API Key 换 IAM Bearer Token，请求需传 project_id 或 space_id
+  other: 注册 IBM Cloud 需信用卡验证身份（联合登录是否需要未说明）；注册后创建 watsonx.ai Lite 服务与项目；用 IBM Cloud API Key 换 IAM Bearer Token，请求需传 project_id 或 space_id
 usage_notes:
   - 区域不同基础域名不同（如 us-south、eu-de、jp-tok），需替换 base_url 中的 {region}。
   - 认证使用 IBM Cloud IAM Bearer Token，不是直接使用 API Key；需先调用 IAM token 接口换取。
   - 请求体在 OpenAI 风格 messages、model、tools 之外通常还需要 project_id 或 space_id。
-  - 官方文档对 OpenAI 兼容程度表述有限，本仓库按 OpenAI 风格但未验证兼容层，标记为 unverified。
+  - 官方 API 参考另有 Model Gateway 路径 /ml/gateway/v1/chat/completions（2026-03-26 公告为预览版）；两条路径均仍用 IAM Token，兼容性未实测，故标记为 unverified。
 sources:
   - {label: Lite 计划与运行时资源, url: "https://www.ibm.com/docs/en/watsonx/saas?topic=cloud-watsonxai-runtime-plans"}
   - {label: 价格, url: "https://www.ibm.com/products/watsonx-ai/pricing"}
@@ -24,6 +24,8 @@ sources:
   - {label: REST API 资源, url: "https://www.ibm.com/docs/en/watsonx/saas?topic=resources-rest-api"}
   - {label: API 凭证, url: "https://www.ibm.com/docs/en/SSYOK8/wsj/getting-started/wx-api-credentials.html"}
   - {label: API 参考, url: "https://cloud.ibm.com/apidocs/watsonx-ai"}
+  - {label: 账号注册要求, url: "https://cloud.ibm.com/docs/account?topic=account-account-getting-started"}
+  - {label: 更新公告, url: "https://www.ibm.com/docs/en/watsonx/saas?topic=watsonx-whats-new"}
 home:
   order: 230
   pages: [readme, readme-b]

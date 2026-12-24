@@ -12,4 +12,4 @@
 - [Hermes 集成](https://docs.sambanova.ai/docs/en/integrations/hermes-agent)
 - [注册 SambaCloud](https://cloud.sambanova.ai/apis)
 
-2026-12-23 核对官方文档；未创建账号或实测 API。
+2026-12-24 核对官方文档；未创建账号或实测 API。
