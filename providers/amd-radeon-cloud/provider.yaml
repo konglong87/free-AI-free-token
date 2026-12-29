@@ -1,6 +1,6 @@
 slug: amd-radeon-cloud
 name: AMD Radeon Cloud Token Factory（中国站）
-verified_at: "2026-12-24"
+verified_at: "2026-12-30"
 base_url: https://developer.amd.com.cn/radeon/api/v1
 openai_compatible: supported
 anthropic_endpoint: https://developer.amd.com.cn/radeon/api
@@ -17,7 +17,8 @@ usage_notes:
   - 平台准入限速：每个 API Key 30 RPM，每 IP 120 RPM，每 Key 8 并发；网关计量：每账号 20 RPM，并受每日点数上限约束。
   - Claude Code 默认发送的 thinking.budget_tokens 会被当前提供的模型以 400 拒绝，需关闭 thinking 或改用 effort。
   - 超限返回 429 并带 Retry-After，请按响应等待后重试。
-  - 非对话模型有专用端点：MinerU2.5-Pro 走 /v1/ocr，OmniVoice 走 /v1/audio/speech，Clef/d3/d3-flash 走 /v1/systemone。
+  - 官方说明所有聊天模型均支持 tools + tool_choice 的 function calling 与 json_object 结构化输出。
+  - 非对话模型有专用端点：Qwen3-Embedding-8B 走 /v1/embeddings，MinerU2.5-Pro 走 /v1/ocr，OmniVoice 走 /v1/audio/speech，Clef/d3/d3-flash 走 /v1/systemone。
 sources:
   - {label: Token Factory 指南, url: "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/"}
   - {label: API 概览, url: "https://amd-aim.github.io/radeon-cloud-docs/api/overview/"}
@@ -41,7 +42,7 @@ models:
   - id: DeepSeek-V4.1-Flash
     capabilities: [文本生成, 图片理解]
     context: 1,048,576
-    note: 支持工具调用
+    note: 默认不思考；别名 DeepSeek-V4.1-Flash-1214
     recommended: true
     smoke: true
     tool_calling: supported
@@ -49,44 +50,78 @@ models:
   - id: DeepSeek-V4-Flash
     capabilities: [文本生成]
     context: 1,048,576
+    note: 默认不思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: Qwen3.8-27B
     capabilities: [文本生成, 图片理解]
     context: 262,144
+    note: 默认思考
+    tool_calling: supported
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: ROCm-Handbook-27B
+    capabilities: [文本生成, 图片理解]
+    context: 262,144
+    note: 接受 reasoning_effort 但从不思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: Qwen4-35B-A3B
     capabilities: [文本生成, 图片理解]
     context: 1,048,576
+    note: 默认思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: Qwen3.8-Flash-Next
     capabilities: [文本生成]
     context: 262,144
+    note: 默认思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: GLM-5.3-Flash
     capabilities: [文本生成]
     context: 262,144
+    note: 默认思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: MiMo-V2.6-Flash
     capabilities: [文本生成, 图片理解]
     context: 1,048,576
+    note: 默认思考且无法关闭（reasoning_effort 不生效）
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: MiniCPM5-2B
     capabilities: [文本生成]
     context: 131,072
+    note: 直接作答，reasoning_effort 不适用
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: MiniCPM-V-4.7-1B
     capabilities: [文本生成, 图片理解]
     context: 262,144
+    note: 用 chat_template_kwargs.enable_thinking 开启思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: MiniCPM-V-4.7-35B-A3B
     capabilities: [文本生成, 图片理解]
     context: 262,144
+    note: 用 chat_template_kwargs.enable_thinking 开启思考
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
   - id: Gemma-4-31B-IT
     capabilities: [文本生成, 图片理解]
     context: 262,144
+    note: 用 chat_template_kwargs.enable_thinking 开启思考；name 为 Gemma 4 31B
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
-  - id: Hy4-flash
+  - id: Hy4.1-flash
     capabilities: [文本生成, 图片理解]
     context: 1,048,320
+    note: 默认思考；别名 Hy4-flash
+    tool_calling: supported
+    home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}
+  - id: Muse-Glimmer-1.5-30B
+    capabilities: [文本生成, 图片理解]
+    context: 1,048,576
+    note: 总是思考，none/minimal 等同 low
+    tool_calling: supported
     home: {pages: [readme, readme-b], group_note: "每日额度按点数计"}

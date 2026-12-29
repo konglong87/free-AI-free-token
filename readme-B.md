@@ -17,7 +17,7 @@
 <td width="25%"><strong><!-- providers-count:start -->26<!-- providers-count:end --></strong><br><sub>供应商目录</sub></td>
 <td width="25%"><strong>OpenAI-compatible</strong><br><sub>优先收录</sub></td>
 <td width="25%"><strong>5</strong><br><sub>固定接入文档</sub></td>
-<td width="25%"><strong><!-- updated:start -->2026-12-24<!-- updated:end --></strong><br><sub>最后整理</sub></td>
+<td width="25%"><strong><!-- updated:start -->2026-12-30<!-- updated:end --></strong><br><sub>最后整理</sub></td>
 </tr>
 </table>
 
@@ -162,7 +162,7 @@ Help me pick a free LLM provider from the free-AI-free-token repo (https://githu
 </tr>
 <tr>
 <td valign="top"><a href="providers/amd-radeon-cloud/"><strong>AMD Radeon Cloud Token Factory（中国站）</strong></a><br><sub>📝 文本生成<br>👁 图片理解</sub><br><br><sub>免费方式：每日额度<br>门槛：有地区限制</sub></td>
-<td valign="top"><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>DeepSeek-V4.1-Flash</code><br><br><strong>文本生成 · 每日额度按点数计</strong><br><code>DeepSeek-V4-Flash</code><br><br><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>Qwen3.8-27B</code><br><code>Qwen4-35B-A3B</code><br><br><strong>文本生成 · 每日额度按点数计</strong><br><code>Qwen3.8-Flash-Next</code><br><code>GLM-5.3-Flash</code><br><br><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>MiMo-V2.6-Flash</code><br><br><strong>文本生成 · 每日额度按点数计</strong><br><code>MiniCPM5-2B</code><br><br><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>MiniCPM-V-4.7-1B</code><br><code>MiniCPM-V-4.7-35B-A3B</code><br><code>Gemma-4-31B-IT</code><br><code>Hy4-flash</code><br><br><a href="https://developer.amd.com.cn/radeon/api/v1">API</a> · <a href="https://developer.amd.com.cn/radeon/tokenfactory">开通 Token Factory</a> · <a href="providers/amd-radeon-cloud/models.md">完整模型</a><br><sub>状态：🟡 官方文档已核对；API 与 Key 待实测 · <a href="https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/">Token Factory 指南</a> · <a href="providers/amd-radeon-cloud/official-links.md">官方来源</a></sub></td>
+<td valign="top"><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>DeepSeek-V4.1-Flash</code><br><br><strong>文本生成 · 每日额度按点数计</strong><br><code>DeepSeek-V4-Flash</code><br><br><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>Qwen3.8-27B</code><br><code>ROCm-Handbook-27B</code><br><code>Qwen4-35B-A3B</code><br><br><strong>文本生成 · 每日额度按点数计</strong><br><code>Qwen3.8-Flash-Next</code><br><code>GLM-5.3-Flash</code><br><br><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>MiMo-V2.6-Flash</code><br><br><strong>文本生成 · 每日额度按点数计</strong><br><code>MiniCPM5-2B</code><br><br><strong>文本生成 · 图片理解 · 每日额度按点数计</strong><br><code>MiniCPM-V-4.7-1B</code><br><code>MiniCPM-V-4.7-35B-A3B</code><br><code>Gemma-4-31B-IT</code><br><code>Hy4.1-flash</code><br><code>Muse-Glimmer-1.5-30B</code><br><br><a href="https://developer.amd.com.cn/radeon/api/v1">API</a> · <a href="https://developer.amd.com.cn/radeon/tokenfactory">开通 Token Factory</a> · <a href="providers/amd-radeon-cloud/models.md">完整模型</a><br><sub>状态：🟡 官方文档已核对；API 与 Key 待实测 · <a href="https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/">Token Factory 指南</a> · <a href="providers/amd-radeon-cloud/official-links.md">官方来源</a></sub></td>
 </tr>
 <tr>
 <td valign="top"><a href="providers/ibm-watsonx/"><strong>IBM watsonx.ai</strong></a><br><sub>📝 文本生成</sub><br><br><sub>免费方式：长期免费<br>门槛：需绑卡 · 无地区限制</sub></td>
